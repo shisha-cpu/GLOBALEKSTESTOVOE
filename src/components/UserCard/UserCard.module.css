@@ -1,0 +1,101 @@
+.card {
+  height: 314px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  gap: 24px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 30px 0px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 26px;
+  width: 100%;
+}
+
+.name {
+  color: rgba(38, 44, 64, 1);
+  font-family: 'Proxima Nova', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: 0%;
+
+  margin: 0;
+  word-break: break-word;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.contactItem {
+  display: flex;
+
+  gap: 8px;
+
+}
+
+.contactIcon {
+  width: 24px;
+  height: 24px;
+
+}
+
+.phone {
+  color: rgba(129, 137, 163, 1);
+  font-family: 'Proxima Nova', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.email {
+  color: rgba(129, 137, 163, 1);
+  font-family: 'Proxima Nova', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: center;
+  word-break: break-all;
+}
+
+
+@media (min-width: 1024px) {
+  .card {
+    width: calc(33.333% - 16px);
+  }
+}
+
+@media (max-width: 1023px) and (min-width: 768px) {
+  .card {
+    width: calc(50% - 12px);
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    width: 100%;
+  }
+}
